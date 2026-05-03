@@ -13,7 +13,7 @@ A full-stack machine learning app that predicts house prices based on user input
 - React.js
 - Uvicorn
 
-## ▶️ Run Backend
+## ▶️ Run 
 ```bash
 cd backend
 uvicorn main:app --reload
